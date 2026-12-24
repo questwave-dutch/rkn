@@ -1,0 +1,4 @@
+{
+ "name":"fpp-rklights","author":"Ryan Klaassen","description":"Optionele uitgaande start- en stopmelding voor RK Light Shows. Lokale installatie.",
+ "version":"1.0.0","pluginName":"RK Light Shows","versions":[{"minFPPVersion":"8.0","branch":"main"}]
+}
